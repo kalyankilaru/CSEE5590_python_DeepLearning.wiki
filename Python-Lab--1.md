@@ -11,10 +11,10 @@ python : version 3
 The main objective is to get familiar with the basics of python by solving the lab assignments. I became familiar with loops, lists, functions and basic python methods. 
 
 ### Features:
-Problem 1: The program checks a given string if it contains all the characters that are required for a good password.<br> 
-Problem 2: The program calculates the middle word, longest word and also reverses all the words in the string.<br>
-Problem 3: The program calculate the triplets in the list which gives a sum of zero<br>
-Problem 4: This program calculates the common student, uncommon and total students who are attending two different classes
+->Problem 1: The program checks a given string if it contains all the characters that are required for a good password.<br> 
+->Problem 2: The program calculates the middle word, longest word and also reverses all the words in the string.<br>
+->Problem 3: The program calculate the triplets in the list which gives a sum of zero<br>
+->Problem 4: This program calculates the common student, uncommon and total students who are attending two different classes
 
 ### Objective 1: 
 To write a program, to check if the password given by the user is following the given criteria by using loops. 
