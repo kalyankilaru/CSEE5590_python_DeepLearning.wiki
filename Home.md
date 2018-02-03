@@ -4,3 +4,5 @@
 Kalyan Kilaru<br>
 Class Id : 22<br>
 Student Id : 16245031
+
+<h3>Python Lab -1 <a href="https://github.com/kalyankilaru/CSEE5590_python_DeepLearning/wiki/Python-Lab--1">Wiki</a></h3>
