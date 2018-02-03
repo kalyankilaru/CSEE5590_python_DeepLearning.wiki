@@ -1,4 +1,4 @@
-## Author: 
+### Author: 
 Kalyan Kilaru<br>
 Class Id : 22<br>
 Student Id : 16245031
@@ -32,7 +32,8 @@ The screenshots for the various inputs given and the output displayed based on t
 
 ![](https://github.com/kalyankilaru/CSEE5590_python_DeepLearning/blob/master/Python-Lab1/Documentation/Problem1-2.PNG)
 
-## Objective 2: Program that accepts a sequence of words(sentence) from the user and then displaying the Middle word, Longest word and the sentence with the words in reverse order.
+## Objective 2: 
+Program that accepts a sequence of words(sentence) from the user and then displaying the Middle word, Longest word and the sentence with the words in reverse order.
 
 ## Implementation:
 The given input by the user is split by using space and then we store the values of words in the sentence in a list and the length of each word in a separate list.
@@ -56,7 +57,8 @@ For the longest word, there can be more than one word with the same length. Here
 
 ![](https://github.com/kalyankilaru/CSEE5590_python_DeepLearning/blob/master/Python-Lab1/Documentation/problem2-2.PNG)
 
-## Objective 3: For a given list of numbers we need find the triplets whose sum will be equal be zero(0).
+## Objective 3: 
+For a given list of numbers we need find the triplets whose sum will be equal be zero(0).
 
 ## Implementation:
 The list is passed to the function where we find the length of the list and then we write three for loops in order to get three digits and we will then find the sum of these numbers. If they are equal to zero then all the triplets will be displayed.
@@ -73,7 +75,8 @@ Even if there are many triplets all of them will be displayed excluding the dupl
 
 ![](https://github.com/kalyankilaru/CSEE5590_python_DeepLearning/blob/master/Python-Lab1/Documentation/problem3-2.PNG)
 
-## Objective 4: To find the common students who are in both python and web application courses and to find the un common students in both of them.
+## Objective 4: 
+To find the common students who are in both python and web application courses and to find the un common students in both of them.
 
 ## Implementation:
 we will be using two for loops one with python students list and the other with web application students list, if the student is in both the lists then the student is appended to a list that is created earlier as Common students list.
