@@ -7,7 +7,8 @@ Student ID: 16245031
 IDE : pycharm Community Edition
 python : version 3.6.4
 
-### Main Objective: The main objective is to get familiar with the Machine learning Models and to use the Natural Language Processing-NLP techniques.
+### Main Objective: 
+The main objective is to get familiar with the Machine learning Models and to use the Natural Language Processing-NLP techniques.
 
 ### Objective 1: To  make a prediction using the Linear discriminant analysis and that shows the difference between it and the logistic regression.
 
@@ -55,3 +56,15 @@ First I used the function to get the tokens and then used the lemmatization meth
 The accuracy increases with the increase in the K value. When the small data set is considered we get the below graph which represents that the accuracy will be a almost same from one point of the K value. When we have the low value of K it means it is most flexible fit.
 
 ![](https://github.com/kalyankilaru/CSEE5590_python_DeepLearning/blob/master/Python-Lab3/Documentation/Question4-1.jpeg)
+
+### Deployment:
+The code is written in python in pycharm IDE
+Imported the numpy module for the objective-4
+Ran the code in IDE and the outputs are checked in console
+
+### Limitations:
+Code is not robust
+Validations are not taken care for inputs in dictionary values.
+
+### References:
+https://www.python-courses.eu/dictionaries.php
