@@ -37,7 +37,67 @@ fashion_7000, finance_7000, law_7000, lifestyle_7000 and test_data these are the
 I have modified the code of data_helpers.py by giving the new data sets and the below code accepts the new data.
 
 ![](https://github.com/kalyankilaru/CSEE5590_python_DeepLearning/blob/master/DL-Lab2/Documentation/pic1.PNG)
-![](https://github.com/kalyankilaru/CSEE5590_python_DeepLearning/blob/master/DL-Lab2/Documentation/pic1.PNG)
-![](https://github.com/kalyankilaru/CSEE5590_python_DeepLearning/blob/master/DL-Lab2/Documentation/pic1.PNG)
-![](https://github.com/kalyankilaru/CSEE5590_python_DeepLearning/blob/master/DL-Lab2/Documentation/pic1.PNG)
-![](https://github.com/kalyankilaru/CSEE5590_python_DeepLearning/blob/master/DL-Lab2/Documentation/pic1.PNG)
+
+The data loading parameters are given as below that takes 5 new data sets.
+
+tf.flags.DEFINE_string("fashion1_7000", "./ICP_data/fashion_7000.txt", "fashion_7000.txt")
+tf.flags.DEFINE_string("finance2_7000", "./ICP_data/finance_7000.txt", "finance_7000.txt")
+tf.flags.DEFINE_string("law3_7000", "./ICP_data/law_7000.txt", "law_7000.txt")
+tf.flags.DEFINE_string("lifestyle4_7000", "./ICP_data/lifestyle_7000.txt", "lifestyle_7000.txt")
+tf.flags.DEFINE_string("TestData5", "./ICP_data/TestData", "TestData")
+
+The data is then loaded or passed to the data_helpers class as shown below.
+
+x_text, y = data_helpers.load_data_and_labels(FLAGS.fashion1_7000,FLAGS.finance2_7000,
+                                              FLAGS.law3_7000, FLAGS.lifestyle4_7000,
+                                              FLAGS.TestData5)
+
+The data is loaded here as shown below in the eval.py in order to evaluate the result or check the loss and accuracy.
+
+if FLAGS.eval_train:
+
+    x_raw, y_test = data_helpers.load_data_and_labels(FLAGS.fashion1_7000, FLAGS.finance2_7000,
+                                                      FLAGS.law3_7000, FLAGS.lifestyle4_7000, FLAGS.TestData5)
+    y_test = np.argmax(y_test, axis=1)
+
+else:
+
+    x_raw = ["master-piece 4 years making", "evrthng off."]
+    y_test = [1, 0]
+
+### Output:
+
+Here is the output graph from the Tensor Flow.
+
+![](https://github.com/kalyankilaru/CSEE5590_python_DeepLearning/blob/master/DL-Lab2/Documentation/pic2.PNG)
+
+### Accuracy Graph:
+The accuracy for the default values that are provided.
+
+![](https://github.com/kalyankilaru/CSEE5590_python_DeepLearning/blob/master/DL-Lab2/Documentation/pic3.PNG)
+
+The accuracy when the embedding_dim is reduced to half i.e., 64
+
+![](https://github.com/kalyankilaru/CSEE5590_python_DeepLearning/blob/master/DL-Lab2/Documentation/pic4.PNG)
+
+The accuracy when the num_filters is reduced to half of the default value.
+
+![](https://github.com/kalyankilaru/CSEE5590_python_DeepLearning/blob/master/DL-Lab2/Documentation/pic5.PNG)
+
+### Loss Graph:
+
+The loss graph with the default values provided for the hyper-parameters.
+
+![](https://github.com/kalyankilaru/CSEE5590_python_DeepLearning/blob/master/DL-Lab2/Documentation/pic6.PNG)
+
+The loss when embedding_dim is reduced to half.
+
+![](https://github.com/kalyankilaru/CSEE5590_python_DeepLearning/blob/master/DL-Lab2/Documentation/pic7.PNG)
+
+The loss when num_filters is reduced to half when compared to the default value.
+
+![](https://github.com/kalyankilaru/CSEE5590_python_DeepLearning/blob/master/DL-Lab2/Documentation/pic8.PNG)
+
+### Conclusion:
+
+The loss reduces and the accuracy increases as we increase the number of iterations. By more iterations the system or the model will be more accurate.
