@@ -36,3 +36,8 @@ fashion_7000, finance_7000, law_7000, lifestyle_7000 and test_data these are the
 ### Evaluation:
 I have modified the code of data_helpers.py by giving the new data sets and the below code accepts the new data.
 
+![](https://github.com/kalyankilaru/CSEE5590_python_DeepLearning/blob/master/DL-Lab2/Documentation/pic1.PNG)
+![](https://github.com/kalyankilaru/CSEE5590_python_DeepLearning/blob/master/DL-Lab2/Documentation/pic1.PNG)
+![](https://github.com/kalyankilaru/CSEE5590_python_DeepLearning/blob/master/DL-Lab2/Documentation/pic1.PNG)
+![](https://github.com/kalyankilaru/CSEE5590_python_DeepLearning/blob/master/DL-Lab2/Documentation/pic1.PNG)
+![](https://github.com/kalyankilaru/CSEE5590_python_DeepLearning/blob/master/DL-Lab2/Documentation/pic1.PNG)
