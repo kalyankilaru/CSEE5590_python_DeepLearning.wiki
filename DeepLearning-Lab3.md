@@ -20,8 +20,11 @@ To implement text classification with CNN, LSTM and RNN models I have considered
 •	To get the same data set for all the models.
 
 •	To write the code that generates the Accuracy/Loss and the graph in the Tensor Board.
+
 •	To keep the parameters same for all the models and run them.
+
 •	Then we will compare the result for each model.
+
 •	To modify the Hyper Parameters and check how it effects the Accuracy for all the models.
 
 
@@ -30,8 +33,11 @@ Same Data set is used for all the three models in order to compare the results e
 
 ### Parameters:
 •	The Learning Rate is taken as 0.001
+
 •	The Training steps taken is 1000
+
 •	128 is the Batch Size taken
+
 •	200 is the Display step taken
 
 ### Evaluation:
@@ -120,6 +126,6 @@ Testing Accuracy: 0.47125452
 ### Conclusion:
 From the above results we can observe that the accuracy and the loss is high for the CNN Model when compared to that of the RNN and LSTM Models. When the Training steps has been increased for the RNN and LSTM the accuracy Increased and the loss has been decreased. In this case the LSTM performs best over RNN Model. 
 
-References:
+### References:
 https://www.tensorflow.org/programmers_guide/
 https://stackoverflow.com/questions/44167134/
