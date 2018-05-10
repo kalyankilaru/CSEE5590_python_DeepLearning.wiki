@@ -75,20 +75,50 @@ The graph or the output for the LSTM Model which is quite similar to that of the
 ![](https://github.com/kalyankilaru/CSEE5590_python_DeepLearning/blob/master/DL-Lab3/Documentation/pic4.PNG)
 
 The below is the Step_Loss_Accuracy for the CNN Model
-
 Step 1, Loss=69134.38228, Accuracy=0.190
-
 Step 200, Loss=1349.51222, Accuracy=0.9245
-
 Step 400, Loss=714.62136, Accuracy=0.9353
-
 Step 600, Loss=529.60330, Accuracy=0.9253
-
 Step 800, Loss=425.59349, Accuracy=0.9153
-
 Step 1000, Loss=439.52534, Accuracy=0.9861
-\
 Optimization Done.
 Testing Accuracy: 0.970668575
 
+The below is the Step_Loss_Accuracy for the RNN Model
+Step 1, Loss=2.9316, Accuracy= 0.128
+
+Step 200, Loss=2.2572, Accuracy= 0.159
+
+Step 400, Loss=1.8823, Accuracy= 0.417
+
+Step 600, Loss=1.9841, Accuracy= 0.363
+
+Step 800, Loss=1.7148, Accuracy= 0.441
+
+Step 1000, Loss=1.44889, Accuracy= 0.514
+
+/Optimization Finished!
+Testing Accuracy: 0.536867
+
+The below is the Step_Loss_Accuracy for the LSTM Model
+Step 1, Loss=2.4718,Accuracy=0.064
+
+Step 200, Loss=2.1881,Accuracy=0.409
+
+Step 400, Loss=1.9338,Accuracy=0.567
+
+Step 600, Loss=1.8280,Accuracy=0.467
+
+Step 800, Loss=1.7814,Accuracy=0.564
+
+Step 1000, Loss=1.3934,Accuracy=0.514
+
+/Optimization Finished!
+Testing Accuracy: 0.47125452
+
 ### Conclusion:
+From the above results we can observe that the accuracy and the loss is high for the CNN Model when compared to that of the RNN and LSTM Models. When the Training steps has been increased for the RNN and LSTM the accuracy Increased and the loss has been decreased. In this case the LSTM performs best over RNN Model. 
+
+References:
+https://www.tensorflow.org/programmers_guide/
+https://stackoverflow.com/questions/44167134/
