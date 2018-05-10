@@ -127,5 +127,7 @@ Testing Accuracy: 0.47125452
 From the above results we can observe that the accuracy and the loss is high for the CNN Model when compared to that of the RNN and LSTM Models. When the Training steps has been increased for the RNN and LSTM the accuracy Increased and the loss has been decreased. In this case the LSTM performs best over RNN Model. 
 
 ### References:
+
 https://www.tensorflow.org/programmers_guide/
+
 https://stackoverflow.com/questions/44167134/
