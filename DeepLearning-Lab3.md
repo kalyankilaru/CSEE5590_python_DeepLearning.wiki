@@ -82,14 +82,14 @@ The graph or the output for the LSTM Model which is quite similar to that of the
 ![](https://github.com/kalyankilaru/CSEE5590_python_DeepLearning/blob/master/DL-Lab3/Documentation/pic4.PNG)
 
 The below is the Step_Loss_Accuracy for the CNN Model
-Step 1, Loss=69134.38228, Accuracy=0.190
-Step 200, Loss=1349.51222, Accuracy=0.9245
-Step 400, Loss=714.62136, Accuracy=0.9353
-Step 600, Loss=529.60330, Accuracy=0.9253
-Step 800, Loss=425.59349, Accuracy=0.9153
-Step 1000, Loss=439.52534, Accuracy=0.9861
-Optimization Done.
-Testing Accuracy: 0.970668575
+Step 1, Loss=69034.3828, Accuracy=0.180
+Step 200, Loss=1249.5122, Accuracy=0.945
+Step 400, Loss=704.6216, Accuracy=0.953
+Step 600, Loss=539.6030, Accuracy=0.953
+Step 800, Loss=415.5939, Accuracy=0.953
+Step 1000, Loss=409.5234, Accuracy=0.961
+Optimization Finished!
+Testing Accuracy: 0.98046875
 
 The below is the Step_Loss_Accuracy for the RNN Model
 Step 1, Loss=2.9316, Accuracy= 0.128
