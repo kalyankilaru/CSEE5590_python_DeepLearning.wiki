@@ -18,6 +18,7 @@ To implement text classification with CNN, LSTM and RNN models I have considered
 
 ### Workflow:
 •	To get the same data set for all the models.
+
 •	To write the code that generates the Accuracy/Loss and the graph in the Tensor Board.
 •	To keep the parameters same for all the models and run them.
 •	Then we will compare the result for each model.
